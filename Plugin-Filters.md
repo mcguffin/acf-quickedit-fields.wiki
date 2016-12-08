@@ -17,3 +17,12 @@ Specifying which field groups to display
  - Parameter: `$conditions`  
    Field group conditions passed to `acf_get_field_groups()`  
 
+
+Number of images in a Gallery Column
+------------------------------------
+
+ - Filter name: `acf_quick_edit_fields_gallery_col_max_images`
+ - Parameter: `$max_images`  
+   Maximum Number of images  
+   Default: `15`
+
