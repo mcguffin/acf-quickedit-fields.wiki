@@ -12,7 +12,7 @@
 | oEmbed           | No             | No          | No          |
 | Image            | Yes            | No          | No          |
 | File             | Yes            | No          | No          |
-| Gallery          | No             | No          | No          |
+| Gallery          | Yes            | No          | No          |
 | *Choice*         |                |             |             |
 | Select           | Yes            | Yes         | Yes         |
 | Checkbox         | Yes            | Yes         | Yes         |
