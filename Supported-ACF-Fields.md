@@ -22,7 +22,7 @@
 | Post Object      | Yes            | No          | No          |
 | Page Link        | Yes            | No          | No          |
 | Relationship     | Yes            | No          | No          |
-| Taxonomy         | No             | No          | No          |
+| Taxonomy         | Yes            | No          | No          |
 | User             | No             | No          | No          |
 | *jQuery*         |                |             |             |
 | Google Map       | No             | No          | No          |
