@@ -9,9 +9,9 @@
 | Password         | Yes (1)        | Yes         | No          |
 | *Content*        |                |             |             |
 | WYSIWYG          | No             | No          | No          |
-| oEmbed           | No             | No          | No          |
-| Image            | Yes            | No          | No          |
-| File             | Yes            | No          | No          |
+| oEmbed           | Yes            | No          | No          |
+| Image            | Yes            | Yes         | Yes         |
+| File             | Yes            | Yes         | Yes         |
 | Gallery          | Yes            | No          | No          |
 | *Choice*         |                |             |             |
 | Select           | Yes            | Yes         | Yes         |
