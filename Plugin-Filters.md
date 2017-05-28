@@ -1,5 +1,5 @@
-Plugin Filters
-==============
+Filters
+=======
 
 Filter field type support
 -------------------------
@@ -25,4 +25,23 @@ Number of images in a Gallery Column
  - Parameter: `$max_images`  
    Maximum Number of images  
    Default: `15`
+
+Render a quick edit input or not
+--------------------------------
+
+ - Filter name: `acf_quick_edit_render_{$field_type}`
+ - Parameter: `$render`  
+   Default: `true`
+ - Parameter: `$acf_field`  
+ - Parameter: `$post_type`  
+
+Actions
+=======
+
+Before render quick/bulk edit Element
+-------------------------------------
+
+ - Action name: `acf_quick_edit_field_{$field_type}`
+ - Parameter: `$acf_field`  
+ - Parameter: `$post_type`  
 
