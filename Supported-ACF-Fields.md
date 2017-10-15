@@ -7,6 +7,7 @@
 | Email            | Yes            | Yes         | Yes         |
 | URL              | Yes            | Yes         | Yes         |
 | Password         | Yes (1)        | Yes         | No          |
+| Range            | Yes            | Yes         | No          |
 | *Content*        |                |             |             |
 | WYSIWYG          | No             | No          | No          |
 | oEmbed           | Yes            | No          | No          |
