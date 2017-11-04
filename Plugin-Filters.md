@@ -35,6 +35,15 @@ Render a quick edit input or not
  - Parameter: `$acf_field`  
  - Parameter: `$post_type`  
 
+Make a column sortable
+----------------------
+
+Return `false` to suppress sortability for the a specific field.
+
+ - Filter name: `acf_quick_edit_sortable_column_{$field_name}`
+ - Parameter: `$sortable`  
+   Default: Whatever is_sortable() on the specific field type returns.
+
 Actions
 =======
 
