@@ -38,7 +38,9 @@ Render a quick edit input or not
 Make a column sortable
 ----------------------
 
-Return `false` to suppress sortability for the a specific field.
+Return `false` to suppress sortability for the a specific field.  
+Return a value_type like `numeric` or `datetime` for typecasting.
+See [WP_Meta_Query::__construct](https://developer.wordpress.org/reference/classes/wp_meta_query/__construct/) for a list of available types.
 
  - Filter name: `acf_quick_edit_sortable_column_{$field_name}`
  - Parameter: `$sortable`  
