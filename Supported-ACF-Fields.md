@@ -1,41 +1,42 @@
-| Field Type       | Column display | Quick Edit  | Bulk Edit   |
-|------------------|----------------|-------------|-------------|
-| *Basic*          |                |             |             |
-| Text             | Yes            | Yes         | Yes         |
-| Textarea         | Yes            | Yes         | Yes         |
-| Number           | Yes            | Yes         | Yes         |
-| Email            | Yes            | Yes         | Yes         |
-| URL              | Yes            | Yes         | Yes         |
-| Password         | Yes (1)        | Yes         | No          |
-| Range            | Yes            | Yes         | No          |
-| *Content*        |                |             |             |
-| WYSIWYG          | No             | No          | No          |
-| oEmbed           | Yes            | No          | No          |
-| Image            | Yes            | Yes         | Yes         |
-| File             | Yes            | Yes         | Yes         |
-| Gallery          | Yes            | No          | No          |
-| *Choice*         |                |             |             |
-| Select           | Yes            | Yes         | Yes         |
-| Checkbox         | Yes            | Yes         | Yes         |
-| Radio            | Yes            | Yes         | Yes         |
-| True/False       | Yes            | Yes         | Yes         |
-| *Relational*     |                |             |             |
-| Post Object      | Yes            | No          | No          |
-| Page Link        | Yes            | No          | No          |
-| Relationship     | Yes            | No          | No          |
-| Taxonomy         | Yes            | No          | No          |
-| User             | No             | No          | No          |
-| *jQuery*         |                |             |             |
-| Google Map       | No             | No          | No          |
-| Date Picker      | Yes            | Yes         | Yes         |
-| Date Time Picker | Yes            | Yes         | Yes         |
-| Time Picker      | Yes            | Yes         | Yes         |
-| Color Picker     | Yes            | Yes         | Yes         |
-| *Layout*         |                |             |             |
-| Message          | No             | No          | No          |
-| Tab              | No             | No          | No          |
-| Repeater         | No             | No          | No          |
-| Flexible Content | No             | No          | No          |
-| Clone            | No             | No          | No          |
+| Field Type       | Column display | Sortable Column | Quick Edit  | Bulk Edit   |
+|------------------|----------------|-----------------|-------------|-------------|
+| *Basic*          |                |                 |             |             |
+| Text             | Yes            | Yes             | Yes         | Yes         |
+| Textarea         | Yes            | No              | Yes         | Yes         |
+| Number           | Yes            | Yes             | Yes         | Yes         |
+| Email            | Yes            | Yes             | Yes         | Yes         |
+| URL              | Yes            | Yes             | Yes         | Yes         |
+| Password         | Yes (1)        | No              | Yes         | No          |
+| Range            | Yes            | Yes             | Yes         | No          |
+| *Content*        |                |                 |             |             |
+| WYSIWYG          | No             | No              | No          | No          |
+| oEmbed           | Yes            | No              | No          | No          |
+| Image            | Yes            | No              | Yes         | Yes         |
+| File             | Yes            | No              | Yes         | Yes         |
+| Gallery          | Yes            |                 | No          | No          |
+| *Choice*         |                |                 |             |             |
+| Select           | Yes            | Yes (2)         | Yes         | Yes         |
+| Checkbox         | Yes            | No              | Yes         | Yes         |
+| Radio            | Yes            | Yes             | Yes         | Yes         |
+| True/False       | Yes            | Yes             | Yes         | Yes         |
+| *Relational*     |                | No              |             |             |
+| Post Object      | Yes            | No              | No          | No          |
+| Page Link        | Yes            | No              | No          | No          |
+| Relationship     | Yes            | No              | No          | No          |
+| Taxonomy         | Yes            | No              | No          | No          |
+| User             | No             | No              | No          | No          |
+| *jQuery*         |                |                 |             |             |
+| Google Map       | No             |                 | No          | No          |
+| Date Picker      | Yes            | Yes             | Yes         | Yes         |
+| Date Time Picker | Yes            | Yes             | Yes         | Yes         |
+| Time Picker      | Yes            | Yes             | Yes         | Yes         |
+| Color Picker     | Yes            | Yes             | Yes         | Yes         |
+| *Layout*         |                |                 |             |             |
+| Message          | No             | No              | No          | No          |
+| Tab              | No             | No              | No          | No          |
+| Repeater         | No             | No              | No          | No          |
+| Flexible Content | No             | No              | No          | No          |
+| Clone            | No             | No              | No          | No          |
 
 (1) Password will show as placeholder.
+(2) Only single selection is sortable
