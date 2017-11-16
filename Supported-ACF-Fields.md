@@ -1,5 +1,5 @@
 | Field Type       | Column display | Sortable Column | Quick Edit  | Bulk Edit   |
-|------------------|----------------|-----------------|-------------|-------------|
+|------------------|:--------------:|:---------------:|:-----------:|:-----------:|
 | *Basic*          |                |                 |             |             |
 | Text             | Yes            | Yes             | Yes         | Yes         |
 | Textarea         | Yes            | No              | Yes         | Yes         |
@@ -39,6 +39,6 @@
 | Flexible Content | No             | No              | No          | No          |
 | Clone            | No             | No              | No          | No          |
 
-(1) Password will show as placeholder.
-(2) Only single selection is sortable
-(3) Grouped Fields will behave just like regular fields
+(1) Password will show as placeholder  
+(2) Only single selection is sortable  
+(3) Grouped Fields will behave just like regular fields  
