@@ -34,9 +34,11 @@
 | *Layout*         |                |                 |             |             |
 | Message          | No             | No              | No          | No          |
 | Tab              | No             | No              | No          | No          |
+| Group            | No (3)         | No              | No          | No          |
 | Repeater         | No             | No              | No          | No          |
 | Flexible Content | No             | No              | No          | No          |
 | Clone            | No             | No              | No          | No          |
 
 (1) Password will show as placeholder.
 (2) Only single selection is sortable
+(3) Grouped Fields will behave just like regular fields
