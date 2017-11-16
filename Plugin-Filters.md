@@ -56,3 +56,9 @@ Before render quick/bulk edit Element
  - Parameter: `$acf_field`  
  - Parameter: `$post_type`  
 
+Plugin upgraded
+---------------
+
+ - Action name: `acf_quick_edit_upgraded`
+ - Parameter: `$new_version`  
+ - Parameter: `$old_version`  
