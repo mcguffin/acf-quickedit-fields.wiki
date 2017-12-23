@@ -8,6 +8,8 @@ To get started using this plugin, go into Custom Fields -> Field Groups, then se
 
 **Show Column:** If checked the ACF field value will be shown in the posts table.
 
+**Sortable Column:** If checked you can sort the table by this column.
+
 **Column Weight:** The number entered here is used to sort the post table columns. Higher weighted columns are shifted to the right. The WordPress default columns are weighted as a multiple of 100, with the leftmost column having a weight of 0, the next one 100 and so on. 
 
 **Allow QuickEdit:** Enable Quick editing of the field value.
