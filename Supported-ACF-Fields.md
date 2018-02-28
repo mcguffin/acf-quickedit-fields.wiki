@@ -19,6 +19,7 @@
 | Checkbox         | Yes            | No              | Yes         | Yes         |
 | Radio            | Yes            | Yes             | Yes         | Yes         |
 | True/False       | Yes            | Yes             | Yes         | Yes         |
+| Button Group     | Yes            | Yes             | Yes         | Yes         |
 | *Relational*     |                | No              |             |             |
 | Post Object      | Yes            | No              | No          | No          |
 | Page Link        | Yes            | No              | No          | No          |
