@@ -38,6 +38,7 @@
 | Repeater         | No             | No              | No          | No          |
 | Flexible Content | No             | No              | No          | No          |
 | Clone            | No             | No              | No          | No          |
+| Accordion        | No             | No              | No          | No          |
 
 (1) Password will show as placeholder  
 (2) Only single selection is sortable  
