@@ -13,21 +13,21 @@
 | oEmbed           | Yes            | No              | No          | No          |
 | Image            | Yes            | No              | Yes         | Yes         |
 | File             | Yes            | No              | Yes         | Yes         |
-| Gallery          | Yes            |                 | No          | No          |
+| Gallery          | Yes            | No              | No          | No          |
 | *Choice*         |                |                 |             |             |
 | Select           | Yes            | Yes (2)         | Yes         | Yes         |
 | Checkbox         | Yes            | No              | Yes         | Yes         |
 | Radio            | Yes            | Yes             | Yes         | Yes         |
 | True/False       | Yes            | Yes             | Yes         | Yes         |
 | Button Group     | Yes            | Yes             | Yes         | Yes         |
-| *Relational*     |                | No              |             |             |
+| *Relational*     |                |                 |             |             |
 | Post Object      | Yes            | No              | No          | No          |
 | Page Link        | Yes            | No              | No          | No          |
 | Relationship     | Yes            | No              | No          | No          |
 | Taxonomy         | Yes            | No              | No          | No          |
 | User             | No             | No              | No          | No          |
 | *jQuery*         |                |                 |             |             |
-| Google Map       | No             |                 | No          | No          |
+| Google Map       | No             | No              | No          | No          |
 | Date Picker      | Yes            | Yes             | Yes         | Yes         |
 | Date Time Picker | Yes            | Yes             | Yes         | Yes         |
 | Time Picker      | Yes            | Yes             | Yes         | Yes         |
