@@ -21,10 +21,11 @@
 | True/False       | Yes            | Yes             | Yes         | Yes         |
 | Button Group     | Yes            | Yes             | Yes         | Yes         |
 | *Relational*     |                |                 |             |             |
+| Link             | No             | No              | No          | No          |
 | Post Object      | Yes            | No              | No          | No          |
 | Page Link        | Yes            | No              | No          | No          |
 | Relationship     | Yes            | No              | No          | No          |
-| Taxonomy         | Yes            | No              | No          | No          |
+| Taxonomy         | Yes            | No              | Yes         | Yes         |
 | User             | No             | No              | No          | No          |
 | *jQuery*         |                |                 |             |             |
 | Google Map       | No             | No              | No          | No          |
