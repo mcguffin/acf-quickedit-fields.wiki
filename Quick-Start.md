@@ -1,5 +1,3 @@
-# Welcome to the ACF Quick Edit Fields wiki!
-
 To get started using this plugin, go into Custom Fields -> Field Groups, then select Edit on the field you want to appear in the quick edit menu. In there, you will see the option for adding it to the quick edit.
 
 ![](/mcguffin/acf-quick-edit-fields/wiki/images/acf-qef-settings-2.2.png)
