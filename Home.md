@@ -3,7 +3,6 @@
 ## Usage
  - [Getting Started](Quick-Start)
  - [Supported ACF Fields](Supported-ACF-Fields)
- - [Known Issues](Known-Issues)
 
 ## Developer Docs
  - [Plugin Filters](Plugin-Filters)
