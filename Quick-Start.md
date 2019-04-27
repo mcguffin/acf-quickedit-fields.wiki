@@ -13,3 +13,13 @@ To get started using this plugin, go into Custom Fields -> Field Groups, then se
 **Allow QuickEdit:** Enable Quick editing of the field value.
 
 **Allow BulkEdit:** Enable Bulk editing of the field values.
+
+## ACF Location Rules
+
+Colums, QuickEdit and BulkEdit will show up, if the view in the WP Admin Table matches the location rule assigned to your field group. In other words: when you see posts that do *not* match the location rule, Column view, Bulk and QuickEdit will not be available.
+
+For example if your field group is enabled for *Posts* with post format *Gallery*, Columns, Bulk and QuickEdit will appear only if you filter the View to Gallery Posts. 
+
+For this reason only the location rules are supported, that can be filtered in the admin table view.
+
+Please refer to the [Feature-Support-Matrix](../Feature-Support-Matrix) for a list of supported location rules.
