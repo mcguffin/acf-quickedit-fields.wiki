@@ -1,6 +1,22 @@
+## WordPress Content Types
+
+| Content Type      | Column View | QuickEdit | BulkEdit |
+|-------------------|-------------|-----------|----------|
+| Posts             | Yes         | Yes       | Yes      |
+| Pages             | Yes         | Yes       | Yes      |
+| Attachments       | Yes         | No        | No       |
+| Custom Post Types | Yes         | Yes       | Yes      |
+| Comments          | No          | No        | No       |
+| Categories        | Yes         | Yes       | No       |
+| Tags              | Yes         | Yes       | No       |
+| Custom Taxonomies | Yes         | Yes       | No       |
+| Users             | Yes         | No        | No       |
+
+## Supported ACF-Fields
+
 | Field Type       | Column display | Sortable Column | Quick Edit  | Bulk Edit   |
 |------------------|:--------------:|:---------------:|:-----------:|:-----------:|
-| *Basic*          |                |                 |             |             |
+| **Basic**        |                |                 |             |             |
 | Text             | Yes            | Yes             | Yes         | Yes         |
 | Textarea         | Yes            | No              | Yes         | Yes         |
 | Number           | Yes            | Yes             | Yes         | Yes         |
@@ -8,32 +24,32 @@
 | URL              | Yes            | Yes             | Yes         | Yes         |
 | Password         | Yes (1)        | No              | Yes         | No          |
 | Range            | Yes            | Yes             | Yes         | No          |
-| *Content*        |                |                 |             |             |
+| **Content**      |                |                 |             |             |
 | WYSIWYG          | No             | No              | No          | No          |
 | oEmbed           | Yes            | No              | No          | No          |
 | Image            | Yes            | No              | Yes         | Yes         |
 | File             | Yes            | No              | Yes         | Yes         |
 | Gallery          | Yes            | No              | No          | No          |
-| *Choice*         |                |                 |             |             |
+| **Choice**       |                |                 |             |             |
 | Select           | Yes            | Yes (2)         | Yes         | Yes         |
 | Checkbox         | Yes            | No              | Yes         | Yes         |
 | Radio            | Yes            | Yes             | Yes         | Yes         |
 | True/False       | Yes            | Yes             | Yes         | Yes         |
 | Button Group     | Yes            | Yes             | Yes         | Yes         |
-| *Relational*     |                |                 |             |             |
+| **Relational**   |                |                 |             |             |
 | Link             | No             | No              | No          | No          |
 | Post Object      | Yes            | No              | No          | No          |
 | Page Link        | Yes            | No              | No          | No          |
 | Relationship     | Yes            | No              | No          | No          |
 | Taxonomy         | Yes            | No              | Yes         | Yes         |
 | User             | No             | No              | No          | No          |
-| *jQuery*         |                |                 |             |             |
+| **jQuery**       |                |                 |             |             |
 | Google Map       | No             | No              | No          | No          |
 | Date Picker      | Yes            | Yes             | Yes         | Yes         |
 | Date Time Picker | Yes            | Yes             | Yes         | Yes         |
 | Time Picker      | Yes            | Yes             | Yes         | Yes         |
 | Color Picker     | Yes            | Yes             | Yes         | Yes         |
-| *Layout*         |                |                 |             |             |
+| **Layout**       |                |                 |             |             |
 | Message          | No             | No              | No          | No          |
 | Tab              | No             | No              | No          | No          |
 | Group            | No (3)         | No              | No          | No          |
@@ -45,3 +61,35 @@
 (1) Password will show as placeholder  
 (2) Only single selection is sortable  
 (3) Grouped Fields will behave just like regular fields  
+
+## ACF Location Rules
+
+| Location Rule     | Column | QuickEdit | BulkEdit |
+|-------------------|--------|-----------|----------|
+| **Post**          |        |           |          |
+| Post-Type         | Yes    | Yes       | Yes      |
+| Post-Template     | No     | No        | No       |
+| Post-Status       | Yes    | Yes       | Yes      |
+| Post-Format       | Yes    | Yes       | Yes      |
+| Post-Category     | Yes    | Yes       | Yes      |
+| Post-Taxonomy     | Yes    | Yes       | Yes      |
+| Post              | No     | No        | No       |
+| **Page**          |        |           |          |
+| Page-Template     | No     | No        | No       |
+| Page-Type         | No     | No        | No       |
+| Page-Parent       | No     | No        | No       |
+| Page              | No     | No        | No       |
+| **User**          |        |           |          |
+| Current User      | Yes    | No        | No       |
+| Current User Role | Yes    | No        | No       |
+| User Form         | Yes    | No        | No       |
+| User Role         | Yes    | No        | No       |
+| **Forms**         |        |           |          |
+| Taxonomy          | Yes    | Yes       | No       |
+| Attachment        | Yes    | No        | No       |
+| Comment           | No     | No        | No       |
+| Widget            | No     | No        | No       |
+| Menu              | No     | No        | No       |
+| Menu Item         | No     | No        | No       |
+| Options Page      | No     | No        | No       |
+
