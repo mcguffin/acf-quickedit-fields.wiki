@@ -1,5 +1,7 @@
 ## WordPress Content Types
 
+*Version 3.0*
+
 | Content Type      | Column View | QuickEdit | BulkEdit |
 |-------------------|-------------|-----------|----------|
 | Posts             | Yes         | Yes       | Yes      |
@@ -13,6 +15,8 @@
 | Users             | Yes         | No        | No       |
 
 ## Supported ACF-Fields
+
+*Version 3.0*
 
 | Field Type       | Column display | Sortable Column | Quick Edit  | Bulk Edit   |
 |------------------|:--------------:|:---------------:|:-----------:|:-----------:|
@@ -37,12 +41,12 @@
 | True/False       | Yes            | Yes             | Yes         | Yes         |
 | Button Group     | Yes            | Yes             | Yes         | Yes         |
 | **Relational**   |                |                 |             |             |
-| Link             | No             | No              | No          | No          |
+| Link             | Yes            | Yes             | Yes         | No          |
 | Post Object      | Yes            | No              | No          | No          |
 | Page Link        | Yes            | No              | No          | No          |
 | Relationship     | Yes            | No              | No          | No          |
 | Taxonomy         | Yes            | No              | Yes         | Yes         |
-| User             | No             | No              | No          | No          |
+| User             | Yes            | No              | No          | No          |
 | **jQuery**       |                |                 |             |             |
 | Google Map       | No             | No              | No          | No          |
 | Date Picker      | Yes            | Yes             | Yes         | Yes         |
@@ -80,8 +84,8 @@
 | Page-Parent       | No     | No        | No       |
 | Page              | No     | No        | No       |
 | **User**          |        |           |          |
-| Current User      | Yes    | No        | No       |
-| Current User Role | Yes    | No        | No       |
+| Current User      | No     | No        | No       |
+| Current User Role | No     | No        | No       |
 | User Form         | Yes    | No        | No       |
 | User Role         | Yes    | No        | No       |
 | **Forms**         |        |           |          |
