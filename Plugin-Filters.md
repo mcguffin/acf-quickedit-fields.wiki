@@ -38,14 +38,14 @@ Render a quick edit input or not
 Make a column sortable
 ----------------------
 
+ - Filter name: `acf_quick_edit_sortable_column_{$field_name}`
+ - Parameter: `$sortable`  
+   Default: Whatever is_sortable() on the specific field type returns.
+
 Return `false` to suppress sortability for the a specific field.  
 Return a value_type like `numeric` or `datetime` if you desire a specific typecasting.
 See [WP_Meta_Query::__construct](https://developer.wordpress.org/reference/classes/wp_meta_query/__construct/) for a list of available types.
 By returning `true` the meta value will not be casted to any type. The native Database sorting for the `meta_value` column type (which is LONGTEXT) will be applied instead.  
-
- - Filter name: `acf_quick_edit_sortable_column_{$field_name}`
- - Parameter: `$sortable`  
-   Default: Whatever is_sortable() on the specific field type returns.
 
 #### Examples
 Let's assume there is an ACF number field named `size`. Sorting is numeric by default:
