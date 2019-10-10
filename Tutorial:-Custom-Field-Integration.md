@@ -1,5 +1,7 @@
 Release 2.4.1 introduced some filters and actions, allowing you to integrate your own implementation of QuickEdit, BulkEdit or Column views.
 
+**Update Notice: In version 3.0.0 `window.acf_quickedit` has been renamed to `window.acf_qef`.**
+
 ## Our use case: Tables
 
 Let's say we want to add QuickEdit functionality for the fabulous [ACF Table Field](https://wordpress.org/plugins/advanced-custom-fields-table-field/). As we are all coders, we cannot stand any kind of convenient UI, and want to edit the Table Data in markdown instead.
@@ -192,7 +194,7 @@ The form element doesn't have a value yet. This is where the JS-Part begins.
 
 ### The JS Part
 
-The JS Object `window.acf_quickedit` has a method for adding new field types.  
+The JS Object `window.acf_qef` has a method for adding new field types.  
 Basically we only need to specify a field type and an init function.  
 
 ```javascript
@@ -208,7 +210,7 @@ Basically we only need to specify a field type and an init function.
         },
     } );
 
-})( jQuery, window.acf_quickedit );
+})( jQuery, window.acf_qef );
 ```
 
 Wrapped in the proper WP action it will look like this:
@@ -225,7 +227,7 @@ add_action('admin_enqueue_scripts',function(){
             qe.field.View.prototype.initialize.apply( this,arguments );
         },
     } );
-})( jQuery, window.acf_quickedit );
+})( jQuery, window.acf_qef );
 EOT;
     wp_add_inline_script( 'acf-quickedit', $script, 'after');
 });
@@ -389,7 +391,7 @@ add_action('admin_enqueue_scripts',function(){
             qe.field.View.prototype.initialize.apply( this,arguments );
         },
     } );
-})( jQuery, window.acf_quickedit );
+})( jQuery, window.acf_qef );
 EOT;
     wp_add_inline_script( 'acf-quickedit', $script, 'after');
 });
