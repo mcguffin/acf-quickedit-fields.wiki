@@ -1,6 +1,6 @@
 Release 2.4.1 introduced some filters and actions, allowing you to integrate your own implementation of QuickEdit, BulkEdit or Column views.
 
-**Update Notice: In version 3.0.0 `window.acf_quickedit` has been renamed to `window.acf_qef`.**
+**Update Notice: In version 3.0.0 `window.acf_quickedit` has been renamed to `window.acf_qef`. 3.0.1 also silently deprecated the `acf_qef_update_{$field_type}` hook. Data to save is just getting passed to `acf_save_post()`.**
 
 ## Our use case: Tables
 
@@ -258,20 +258,6 @@ The result looks good. Finally!
 
 ![Quick Edit Field with Value](https://user-images.githubusercontent.com/402988/45254467-00c31600-b379-11e8-83ee-5855cecbec36.png)
 
-### Saving the Data
-
-When we make some changes and hit the update button, nothing is happening yet. We hook into `acf_qef_update_{$field_type}` to update the field value.
-
-```php
-add_action( 'acf_qef_update_table', function( $value, $object_id, $acf_field ){
-
-    $value = parse_markdown_table( $value );
-
-    update_field( $acf_field['key'], $value, $object_id );
-
-}, 10, 3 );
-```
-
 And thats all.
 
 ## All the parts put together
@@ -403,12 +389,4 @@ add_filter('acf_qef_get_value_table',function( $value, $object_id, $format_value
 
 }, 10, 4 );
 
-// Saving the Data
-add_action( 'acf_qef_update_table', function( $value, $object_id, $acf_field ){
-
-    $value = parse_markdown_table( $value );
-
-    update_field( $acf_field['key'], $value, $object_id );
-
-}, 10, 3 );
 ```
