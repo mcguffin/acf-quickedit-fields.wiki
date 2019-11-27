@@ -2,7 +2,7 @@
 
 ## Usage
  - [Getting Started](Quick-Start)
- - [Supported ACF Fields](Supported-ACF-Fields)
+ - [Supported ACF Fields](Feature-Support-Matrix)
 
 ## Developer Docs
  - [Plugin Filters](Plugin-Filters)
