@@ -42,7 +42,7 @@
 | Button Group     | Yes            | Yes             | Yes         | Yes         |
 | **Relational**   |                |                 |             |             |
 | Link             | Yes            | Yes             | Yes         | No          |
-| Post Object      | Yes            | No              | No          | No          |
+| Post Object      | Yes            | No              | Yes         | Yes         |
 | Page Link        | Yes            | No              | No          | No          |
 | Relationship     | Yes            | No              | No          | No          |
 | Taxonomy         | Yes            | No              | Yes         | Yes         |
