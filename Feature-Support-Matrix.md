@@ -1,6 +1,6 @@
 ## WordPress Content Types
 
-*Version 3.0*
+*Version 3.2*
 
 | Content Type      | Column View | QuickEdit | BulkEdit |
 |-------------------|-------------|-----------|----------|
@@ -16,7 +16,7 @@
 
 ## Supported ACF-Fields
 
-*Version 3.0*
+*Version 3.2*
 
 | Field Type       | Column display | Sortable Column | Quick Edit  | Bulk Edit   | Filter  |
 |------------------|:--------------:|:---------------:|:-----------:|:-----------:|:-------:|
