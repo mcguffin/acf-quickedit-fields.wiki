@@ -18,53 +18,54 @@
 
 *Version 3.0*
 
-| Field Type       | Column display | Sortable Column | Quick Edit  | Bulk Edit   |
-|------------------|:--------------:|:---------------:|:-----------:|:-----------:|
-| **Basic**        |                |                 |             |             |
-| Text             | Yes            | Yes             | Yes         | Yes         |
-| Textarea         | Yes            | No              | Yes         | Yes         |
-| Number           | Yes            | Yes             | Yes         | Yes         |
-| Email            | Yes            | Yes             | Yes         | Yes         |
-| URL              | Yes            | Yes             | Yes         | Yes         |
-| Password         | Yes (1)        | No              | Yes         | No          |
-| Range            | Yes            | Yes             | Yes         | No          |
-| **Content**      |                |                 |             |             |
-| WYSIWYG          | No             | No              | No          | No          |
-| oEmbed           | Yes            | No              | No          | No          |
-| Image            | Yes            | No              | Yes         | Yes         |
-| File             | Yes            | No              | Yes         | Yes         |
-| Gallery          | Yes            | No              | No          | No          |
-| **Choice**       |                |                 |             |             |
-| Select           | Yes            | Yes (2)         | Yes         | Yes         |
-| Checkbox         | Yes            | No              | Yes         | Yes         |
-| Radio            | Yes            | Yes             | Yes         | Yes         |
-| True/False       | Yes            | Yes             | Yes         | Yes         |
-| Button Group     | Yes            | Yes             | Yes         | Yes         |
-| **Relational**   |                |                 |             |             |
-| Link             | Yes            | Yes             | Yes         | No          |
-| Post Object      | Yes            | No              | Yes         | Yes         |
-| Page Link        | Yes            | No              | No          | No          |
-| Relationship     | Yes            | No              | No          | No          |
-| Taxonomy         | Yes            | No              | Yes         | Yes         |
-| User             | Yes            | No              | No          | No          |
-| **jQuery**       |                |                 |             |             |
-| Google Map       | No             | No              | No          | No          |
-| Date Picker      | Yes            | Yes             | Yes         | Yes         |
-| Date Time Picker | Yes            | Yes             | Yes         | Yes         |
-| Time Picker      | Yes            | Yes             | Yes         | Yes         |
-| Color Picker     | Yes            | Yes             | Yes         | Yes         |
-| **Layout**       |                |                 |             |             |
-| Message          | No             | No              | No          | No          |
-| Tab              | No             | No              | No          | No          |
-| Group            | No (3)         | No              | No          | No          |
-| Repeater         | No             | No              | No          | No          |
-| Flexible Content | No             | No              | No          | No          |
-| Clone            | No             | No              | No          | No          |
-| Accordion        | No             | No              | No          | No          |
+| Field Type       | Column display | Sortable Column | Quick Edit  | Bulk Edit   | Filter  |
+|------------------|:--------------:|:---------------:|:-----------:|:-----------:|:-------:|
+| **Basic**        |                |                 |             |             |         |
+| Text             | Yes            | Yes             | Yes         | Yes         | No      |
+| Textarea         | Yes            | No              | Yes         | Yes         | No      |
+| Number           | Yes            | Yes             | Yes         | Yes         | No      |
+| Email            | Yes            | Yes             | Yes         | Yes         | No      |
+| URL              | Yes            | Yes             | Yes         | Yes         | No      |
+| Password         | Yes (1)        | No              | Yes         | No          | No      |
+| Range            | Yes            | Yes             | Yes         | No          | No      |
+| **Content**      |                |                 |             |             |         |
+| WYSIWYG          | No             | No              | No          | No          | No      |
+| oEmbed           | Yes            | No              | No          | No          | No      |
+| Image            | Yes            | No              | Yes         | Yes         | No      |
+| File             | Yes            | No              | Yes         | Yes         | No      |
+| Gallery          | Yes            | No              | No          | No          | No      |
+| **Choice**       |                |                 |             |             |         |
+| Select           | Yes            | Yes (2)         | Yes         | Yes         | Yes (4) |
+| Checkbox         | Yes            | No              | Yes         | Yes         | No      |
+| Radio            | Yes            | Yes             | Yes         | Yes         | Yes     |
+| True/False       | Yes            | Yes             | Yes         | Yes         | Yes     |
+| Button Group     | Yes            | Yes             | Yes         | Yes         | Yes     |
+| **Relational**   |                |                 |             |             |         |
+| Link             | Yes            | Yes             | Yes         | No          | No      |
+| Post Object      | Yes            | No              | Yes         | Yes         | No      |
+| Page Link        | Yes            | No              | No          | No          | No      |
+| Relationship     | Yes            | No              | No          | No          | No      |
+| Taxonomy         | Yes            | No              | Yes         | Yes         | No      |
+| User             | Yes            | No              | No          | No          | No      |
+| **jQuery**       |                |                 |             |             |         |
+| Google Map       | No             | No              | No          | No          | No      |
+| Date Picker      | Yes            | Yes             | Yes         | Yes         | No      |
+| Date Time Picker | Yes            | Yes             | Yes         | Yes         | No      |
+| Time Picker      | Yes            | Yes             | Yes         | Yes         | No      |
+| Color Picker     | Yes            | Yes             | Yes         | Yes         | No      |
+| **Layout**       |                |                 |             |             |         |
+| Message          | No             | No              | No          | No          | No      |
+| Tab              | No             | No              | No          | No          | No      |
+| Group            | No (3)         | No              | No          | No          | No      |
+| Repeater         | No             | No              | No          | No          | No      |
+| Flexible Content | No             | No              | No          | No          | No      |
+| Clone            | No             | No              | No          | No          | No      |
+| Accordion        | No             | No              | No          | No          | No      |
 
 (1) Password will show as placeholder  
 (2) Only single selection is sortable  
 (3) Grouped Fields will behave just like regular fields  
+(4) If select multiple values is off
 
 ## ACF Location Rules
 
