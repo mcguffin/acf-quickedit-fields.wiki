@@ -36,7 +36,7 @@
 | Gallery          | Yes            | No              | No          | No          | No      |
 | **Choice**       |                |                 |             |             |         |
 | Select           | Yes            | Yes (2)         | Yes         | Yes         | Yes (4) |
-| Checkbox         | Yes            | No              | Yes         | Yes         | No      |
+| Checkbox         | Yes            | No              | Yes         | Yes         | Yes     |
 | Radio            | Yes            | Yes             | Yes         | Yes         | Yes     |
 | True/False       | Yes            | Yes             | Yes         | Yes         | Yes     |
 | Button Group     | Yes            | Yes             | Yes         | Yes         | Yes     |
